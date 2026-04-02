@@ -1,4 +1,0 @@
-2026-04-01 22:22:14,958 - INFO - Pedido procesado: {'cliente': 'Juan', 'producto': 'Remera', 'cantidad': 1, 'precio': 20000}
-2026-04-01 22:22:16,139 - INFO - Pedido procesado: {'cliente': 'Ana', 'producto': 'Pantalon', 'cantidad': 2, 'precio': 25000}
-2026-04-01 22:22:16,139 - ERROR - Pedido inválido: {'cliente': 'Pedro', 'producto': 'Zapatillas', 'cantidad': -1, 'precio': 50000} - Cantidad invalida (-1.0)
-2026-04-01 22:22:16,331 - INFO - Pedido procesado: {'cliente': 'Matias', 'producto': 'Gorro', 'cantidad': 3, 'precio': 15000}
